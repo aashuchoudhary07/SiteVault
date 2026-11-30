@@ -6,7 +6,7 @@ It provides a centralized workspace where users can create projects, upload site
 
 ## 🌐 Live Demo
 
-**Live Website:** [SiteVault – Live]([ADD_YOUR_NETLIFY_URL_HERE](https://sitevaultphoto.netlify.app/))
+**Live Website:** [SiteVault – Live](https://sitevaultphoto.netlify.app/).
 
 ## ✨ Features
 
