@@ -1,0 +1,999 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+}
+
+/* ================================
+   SITEVAULT - PREMIUM UI REDESIGN
+================================ */
+
+/* Global Background */
+body {
+  background: #f4f6fb !important;
+  color: #1e293b;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Smooth UI */
+* {
+  transition-property: background-color, border-color, box-shadow, color, transform;
+  transition-duration: 200ms;
+}
+
+/* Premium Dark Sidebar */
+aside.fixed.left-0.top-0 {
+  background: linear-gradient(180deg, #111827 0%, #172554 100%) !important;
+  border-right: 1px solid #263449 !important;
+  box-shadow: 8px 0 30px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Sidebar Text */
+aside.fixed.left-0.top-0 * {
+  color: #cbd5e1;
+}
+
+/* Sidebar Hover */
+aside.fixed.left-0.top-0 button:hover {
+  background: rgba(255, 255, 255, 0.09) !important;
+  color: #ffffff !important;
+}
+
+/* Sidebar Active Navigation */
+aside.fixed.left-0.top-0 button[class*="bg-blue-50"] {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+aside.fixed.left-0.top-0 button[class*="bg-blue-50"] * {
+  color: #ffffff !important;
+}
+
+/* Main Dashboard Background */
+main {
+  background: #f4f6fb;
+}
+
+/* Cloud Storage Card - Dark Sidebar Fix */
+aside.fixed.left-0.top-0 div[class*="bg-slate-50"],
+aside.fixed.left-0.top-0 div[class*="bg-white"] {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 14px;
+}
+
+/* Storage Card Text */
+aside.fixed.left-0.top-0 div[class*="bg-slate-50"] *,
+aside.fixed.left-0.top-0 div[class*="bg-white"] * {
+  color: #e2e8f0 !important;
+}
+
+/* Storage Progress Background */
+aside.fixed.left-0.top-0 div[class*="bg-slate-200"] {
+  background: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Cloud Storage Card - Visibility Fix */
+aside.fixed.left-0.top-0 div[class*="bg-blue-50"] {
+  background: #1e3a5f !important;
+  border: 1px solid #334e75 !important;
+  border-radius: 16px !important;
+}
+
+/* Cloud Storage Text */
+aside.fixed.left-0.top-0 div[class*="bg-blue-50"] * {
+  color: #e2e8f0 !important;
+}
+
+/* Cloud Storage Heading */
+aside.fixed.left-0.top-0 div[class*="bg-blue-50"] p,
+aside.fixed.left-0.top-0 div[class*="bg-blue-50"] h3 {
+  color: #ffffff !important;
+}
+
+/* Cloud Icon */
+aside.fixed.left-0.top-0 div[class*="bg-blue-50"] svg {
+  color: #93c5fd !important;
+}
+
+/* SiteVault Cloud Storage Card */
+aside.fixed.left-0.top-0 > div.absolute.bottom-6 {
+  background: linear-gradient(135deg, #1e3a5f, #172554) !important;
+  border: 1px solid #334e75 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Cloud Storage Icon */
+aside.fixed.left-0.top-0 > div.absolute.bottom-6 svg {
+  color: #60a5fa !important;
+}
+
+/* Cloud Storage Heading */
+aside.fixed.left-0.top-0 > div.absolute.bottom-6 p.font-semibold {
+  color: #ffffff !important;
+}
+
+/* Cloud Storage Description */
+aside.fixed.left-0.top-0 > div.absolute.bottom-6 p.mt-1 {
+  color: #cbd5e1 !important;
+}
+
+/* =================================
+   DASHBOARD - PREMIUM SAAS DESIGN
+================================= */
+
+/* Search Bar */
+main > div.mb-8.flex.max-w-xl {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  padding: 16px 20px !important;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04) !important;
+}
+
+main > div.mb-8.flex.max-w-xl:focus-within {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.10) !important;
+}
+
+/* Statistics Cards */
+main > div.mb-10.grid > div {
+  background: linear-gradient(145deg, #ffffff, #f9fbff) !important;
+  border: 1px solid #e5eaf2 !important;
+  border-radius: 20px !important;
+  padding: 26px !important;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.04) !important;
+}
+
+main > div.mb-10.grid > div:hover {
+  transform: translateY(-5px);
+  border-color: #bfdbfe !important;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.10) !important;
+}
+
+/* Statistics Numbers */
+main > div.mb-10.grid h3 {
+  font-size: 32px !important;
+  font-weight: 800 !important;
+  letter-spacing: -1px;
+  color: #172554 !important;
+}
+
+/* Statistics Labels */
+main > div.mb-10.grid p {
+  color: #64748b !important;
+  font-weight: 500;
+}
+
+/* Statistics Icons */
+main > div.mb-10.grid > div > div > div {
+  border-radius: 14px !important;
+  padding: 14px !important;
+}
+
+/* Recent Projects Cards */
+#projects-section > div.grid > div {
+  border: 1px solid #e5eaf2 !important;
+  border-radius: 20px !important;
+  background: #ffffff !important;
+  box-shadow: 0 5px 18px rgba(15, 23, 42, 0.04) !important;
+}
+
+#projects-section > div.grid > div:hover {
+  transform: translateY(-5px);
+  border-color: #bfdbfe !important;
+  box-shadow: 0 15px 35px rgba(37, 99, 235, 0.10) !important;
+}
+
+/* Project Card Titles */
+#projects-section > div.grid h3 {
+  color: #172554 !important;
+  font-weight: 750 !important;
+}
+
+/* Project Card Description */
+#projects-section > div.grid p {
+  line-height: 1.6;
+}
+
+/* Section Heading */
+#projects-section h3 {
+  letter-spacing: -0.4px;
+}
+
+/* =================================
+   SITEVAULT - BUTTONS & FORMS
+================================= */
+
+/* Primary Blue Buttons */
+main button.bg-blue-600,
+main button[class*="bg-blue-600"] {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8) !important;
+  border: none !important;
+  border-radius: 11px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.15);
+}
+
+main button.bg-blue-600:hover,
+main button[class*="bg-blue-600"]:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af) !important;
+  box-shadow: 0 7px 16px rgba(37, 99, 235, 0.25);
+  transform: translateY(-1px);
+}
+
+/* Input Fields */
+main input,
+main textarea,
+main select {
+  border-radius: 11px !important;
+  border-color: #dbe2ec !important;
+  background-color: #ffffff !important;
+  color: #1e293b !important;
+  transition: all 0.2s ease !important;
+}
+
+main input:focus,
+main textarea:focus,
+main select:focus {
+  border-color: #3b82f6 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.10) !important;
+}
+
+/* Form Containers */
+main form.rounded-2xl,
+main form.rounded-xl {
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05) !important;
+}
+
+/* Secondary Buttons */
+main button.border {
+  transition: all 0.2s ease !important;
+}
+
+/* Project Edit and Delete Buttons */
+#projects-section button.border-blue-200:hover {
+  background: #eff6ff !important;
+  border-color: #93c5fd !important;
+}
+
+#projects-section button.border-red-200:hover {
+  background: #fef2f2 !important;
+  border-color: #fca5a5 !important;
+}
+
+/* Disabled Buttons */
+main button:disabled {
+  cursor: not-allowed;
+  transform: none !important;
+  opacity: 0.55;
+}
+
+/* =================================
+   SITEVAULT - PREMIUM MODALS
+================================= */
+
+/* Modal Background Overlay */
+.fixed.inset-0.z-50 {
+  background: rgba(15, 23, 42, 0.65) !important;
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+
+/* Modal Cards */
+.fixed.inset-0.z-50 > div {
+  border: 1px solid rgba(226, 232, 240, 0.8) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 25px 70px rgba(15, 23, 42, 0.22) !important;
+}
+
+/* Modal Headings */
+.fixed.inset-0.z-50 h2,
+.fixed.inset-0.z-50 h3 {
+  color: #172554 !important;
+  font-weight: 750 !important;
+  letter-spacing: -0.4px;
+}
+
+/* Modal Paragraphs */
+.fixed.inset-0.z-50 p {
+  line-height: 1.6;
+}
+
+/* Modal Close Buttons */
+.fixed.inset-0.z-50 button {
+  transition: all 0.2s ease !important;
+}
+
+.fixed.inset-0.z-50 button:hover {
+  transform: translateY(-1px);
+}
+
+/* Modal Form Inputs */
+.fixed.inset-0.z-50 input,
+.fixed.inset-0.z-50 textarea,
+.fixed.inset-0.z-50 select {
+  border-radius: 11px !important;
+}
+
+/* Smooth Modal Appearance */
+.fixed.inset-0.z-50 > div {
+  animation: sitevaultModalIn 0.25s ease-out;
+}
+
+@keyframes sitevaultModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ==========================================
+   SITEVAULT — PREMIUM SAAS THEME
+   MIDNIGHT NAVY + ELECTRIC BLUE
+========================================== */
+
+:root {
+  --sv-primary: #2563eb;
+  --sv-primary-dark: #1d4ed8;
+  --sv-navy: #111827;
+  --sv-heading: #172554;
+  --sv-text: #334155;
+  --sv-muted: #64748b;
+  --sv-bg: #f1f5f9;
+  --sv-card: #ffffff;
+  --sv-border: #e2e8f0;
+}
+
+/* Main application background */
+body {
+  background: var(--sv-bg) !important;
+  color: var(--sv-text) !important;
+  font-family: Inter, "Segoe UI", sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Main content */
+main {
+  background: var(--sv-bg) !important;
+  min-height: 100vh;
+}
+
+/* Headings */
+main h1,
+main h2,
+main h3 {
+  color: var(--sv-heading);
+  letter-spacing: -0.5px;
+}
+
+/* Paragraphs */
+main p {
+  color: var(--sv-muted);
+}
+
+/* All cards */
+main .rounded-2xl.border,
+main .rounded-xl.border {
+  border-color: var(--sv-border) !important;
+  background-color: var(--sv-card);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.035);
+}
+
+/* Card hover */
+main .rounded-2xl.border:hover {
+  border-color: #cbdcfb !important;
+}
+
+/* Primary buttons */
+main button.bg-blue-600,
+main button[class*="bg-blue-600"] {
+  background: var(--sv-primary) !important;
+  color: white !important;
+  border: 1px solid var(--sv-primary) !important;
+  border-radius: 12px !important;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.16);
+}
+
+main button.bg-blue-600:hover,
+main button[class*="bg-blue-600"]:hover {
+  background: var(--sv-primary-dark) !important;
+  transform: translateY(-2px);
+}
+
+/* Inputs */
+main input,
+main textarea,
+main select {
+  background: #ffffff !important;
+  color: #1e293b !important;
+  border: 1px solid #dbe3ef !important;
+  border-radius: 12px !important;
+}
+
+main input:focus,
+main textarea:focus,
+main select:focus {
+  border-color: var(--sv-primary) !important;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.10) !important;
+  outline: none !important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eaf0f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b8c6d9;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8298b5;
+}
+
+/* Selection */
+::selection {
+  background: #bfdbfe;
+  color: #172554;
+}
+
+/* =====================================
+   SITEVAULT - PREMIUM SIDEBAR FIX
+===================================== */
+
+/* Sidebar background */
+aside.fixed.left-0.top-0 {
+  background: linear-gradient(
+    180deg,
+    #0b1220 0%,
+    #111c33 55%,
+    #172554 100%
+  ) !important;
+  border-right: 1px solid #26364f !important;
+}
+
+/* All navigation buttons - default */
+aside.fixed.left-0.top-0 button {
+  background: transparent !important;
+  color: #aebbd0 !important;
+  border: 1px solid transparent !important;
+  box-shadow: none !important;
+  border-radius: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Navigation button text and icons */
+aside.fixed.left-0.top-0 button * {
+  color: inherit !important;
+}
+
+/* Hover effect */
+aside.fixed.left-0.top-0 button:hover {
+  background: rgba(59, 130, 246, 0.12) !important;
+  border-color: rgba(96, 165, 250, 0.15) !important;
+  color: #ffffff !important;
+  transform: translateX(3px);
+}
+
+/* Selected navigation button */
+aside.fixed.left-0.top-0 button[class*="bg-blue-50"] {
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  ) !important;
+  color: #ffffff !important;
+  box-shadow: 0 5px 18px rgba(37, 99, 235, 0.25) !important;
+}
+
+/* Sidebar divider */
+aside.fixed.left-0.top-0 hr {
+  border-color: #334155 !important;
+}
+
+/* Sidebar headings */
+aside.fixed.left-0.top-0 p {
+  color: #94a3b8;
+}
+
+/* ==========================================
+   SITEVAULT - PREMIUM GLOWING BUTTONS
+========================================== */
+
+/* Smooth button animation */
+button {
+  position: relative;
+  transition: all 0.25s ease !important;
+  overflow: hidden;
+}
+
+/* All buttons - subtle default glow */
+button:not(:disabled) {
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.08);
+}
+
+/* Hover - premium blue glow */
+button:not(:disabled):hover {
+  box-shadow:
+    0 0 8px rgba(59, 130, 246, 0.30),
+    0 0 18px rgba(59, 130, 246, 0.18),
+    0 5px 15px rgba(15, 23, 42, 0.10) !important;
+  transform: translateY(-2px);
+}
+
+/* Click effect */
+button:not(:disabled):active {
+  transform: scale(0.97) !important;
+  box-shadow:
+    0 0 12px rgba(59, 130, 246, 0.35) !important;
+}
+
+/* Blue primary buttons */
+button.bg-blue-600,
+button[class*="bg-blue-600"] {
+  box-shadow:
+    0 0 10px rgba(37, 99, 235, 0.22),
+    0 5px 15px rgba(37, 99, 235, 0.16) !important;
+}
+
+button.bg-blue-600:hover,
+button[class*="bg-blue-600"]:hover {
+  box-shadow:
+    0 0 10px rgba(59, 130, 246, 0.55),
+    0 0 25px rgba(37, 99, 235, 0.35),
+    0 8px 22px rgba(37, 99, 235, 0.22) !important;
+}
+
+/* Sidebar navigation glow */
+aside.fixed.left-0.top-0 button:hover {
+  box-shadow:
+    0 0 10px rgba(59, 130, 246, 0.22),
+    0 0 22px rgba(37, 99, 235, 0.12) !important;
+}
+
+/* Sidebar selected button */
+aside.fixed.left-0.top-0 button[class*="bg-blue-50"] {
+  box-shadow:
+    0 0 10px rgba(59, 130, 246, 0.35),
+    0 0 24px rgba(37, 99, 235, 0.20) !important;
+}
+
+/* Red / Delete buttons - red glow */
+button[class*="text-red"]:hover,
+button[class*="bg-red"]:hover,
+button[class*="border-red"]:hover {
+  box-shadow:
+    0 0 10px rgba(239, 68, 68, 0.30),
+    0 0 20px rgba(239, 68, 68, 0.15) !important;
+}
+
+/* Disabled buttons */
+button:disabled {
+  box-shadow: none !important;
+  transform: none !important;
+  cursor: not-allowed;
+}
+
+/* Keyboard focus glow */
+button:focus-visible {
+  outline: 2px solid #60a5fa !important;
+  outline-offset: 3px;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.35) !important;
+}
+
+/* ==========================================
+   SITEVAULT - AURORA PREMIUM COLOR THEME
+========================================== */
+
+/* Main app background */
+body {
+  background: linear-gradient(
+    135deg,
+    #e8efff 0%,
+    #edf0ff 45%,
+    #e9e7ff 100%
+  ) !important;
+}
+
+main {
+  background: linear-gradient(
+    135deg,
+    #eaf0ff 0%,
+    #f0efff 50%,
+    #e8edff 100%
+  ) !important;
+}
+
+/* Dashboard header */
+main > div:first-child {
+  border-color: rgba(148, 163, 184, 0.20);
+}
+
+/* Statistics cards */
+main > div.mb-10.grid > div:nth-child(1) {
+  background: linear-gradient(135deg, #ffffff, #dbeafe) !important;
+  border: 1px solid #bfdbfe !important;
+}
+
+main > div.mb-10.grid > div:nth-child(2) {
+  background: linear-gradient(135deg, #ffffff, #f3e8ff) !important;
+  border: 1px solid #e9d5ff !important;
+}
+
+main > div.mb-10.grid > div:nth-child(3) {
+  background: linear-gradient(135deg, #ffffff, #d1fae5) !important;
+  border: 1px solid #a7f3d0 !important;
+}
+
+/* Statistics numbers */
+main > div.mb-10.grid h3 {
+  color: #172554 !important;
+}
+
+/* Search bar */
+main > div.mb-8.flex.max-w-xl {
+  background: linear-gradient(135deg, #ffffff, #eff6ff) !important;
+  border: 1px solid #c7d2fe !important;
+}
+
+/* Project cards */
+#projects-section > div.grid > div {
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #f0f5ff 100%
+  ) !important;
+  border: 1px solid #d5e1f5 !important;
+  box-shadow: 0 8px 24px rgba(49, 46, 129, 0.07) !important;
+}
+
+#projects-section > div.grid > div:hover {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #e0eaff
+  ) !important;
+  border-color: #93c5fd !important;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.13) !important;
+}
+
+/* Other content cards */
+main .rounded-2xl.border,
+main .rounded-xl.border {
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #f3f6ff 100%
+  ) !important;
+  border-color: #dbe4f3 !important;
+}
+
+/* Page section headings */
+main h1,
+main h2,
+main h3 {
+  color: #172554 !important;
+}
+
+/* Photo gallery image containers */
+main img {
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+main img:hover {
+  filter: saturate(1.08);
+}
+
+/* Settings and form panels */
+main form,
+main .bg-white {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #f0f4ff
+  ) !important;
+}
+
+/* Modal surfaces */
+.fixed.inset-0.z-50 > div {
+  background: linear-gradient(
+    145deg,
+    #ffffff,
+    #f1f5ff
+  ) !important;
+}
+
+/* Page separators */
+main hr {
+  border-color: #d5deef !important;
+}
+
+/* Smooth background transitions */
+main,
+main .rounded-2xl,
+main .rounded-xl {
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ==========================================
+   SITEVAULT - PREMIUM PROFILE SETTINGS
+========================================== */
+
+/* Profile Modal */
+.fixed.inset-0.z-50 > div:has(h2) {
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #eef2ff 55%,
+    #e0e7ff 100%
+  ) !important;
+  border: 1px solid #c7d2fe !important;
+  border-radius: 24px !important;
+  box-shadow:
+    0 25px 70px rgba(30, 41, 100, 0.25),
+    0 0 25px rgba(99, 102, 241, 0.12) !important;
+  overflow: hidden;
+}
+
+/* Profile heading */
+.fixed.inset-0.z-50 h2 {
+  color: #312e81 !important;
+  font-size: 23px !important;
+  font-weight: 800 !important;
+}
+
+/* Description */
+.fixed.inset-0.z-50 h2 + p {
+  color: #64748b !important;
+}
+
+/* Form labels */
+.fixed.inset-0.z-50 label {
+  color: #3730a3 !important;
+  font-weight: 600 !important;
+}
+
+/* Profile input fields */
+.fixed.inset-0.z-50 input:not([type="file"]) {
+  background: rgba(255, 255, 255, 0.90) !important;
+  border: 1px solid #c7d2fe !important;
+  border-radius: 13px !important;
+  color: #1e1b4b !important;
+  box-shadow: 0 3px 10px rgba(49, 46, 129, 0.04);
+}
+
+/* Input focus */
+.fixed.inset-0.z-50 input:focus {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.13) !important;
+}
+
+/* Logo preview */
+.fixed.inset-0.z-50 img {
+  border-radius: 15px !important;
+  border: 1px solid #c7d2fe;
+  box-shadow: 0 5px 15px rgba(49, 46, 129, 0.10);
+}
+
+/* Save Profile button */
+.fixed.inset-0.z-50 button.bg-blue-600,
+.fixed.inset-0.z-50 button[class*="bg-blue-600"] {
+  background: linear-gradient(
+    110deg,
+    #2563eb,
+    #4f46e5,
+    #7c3aed
+  ) !important;
+  border: none !important;
+  color: #ffffff !important;
+  border-radius: 13px !important;
+  box-shadow: 0 7px 20px rgba(79, 70, 229, 0.28) !important;
+}
+
+.fixed.inset-0.z-50 button.bg-blue-600:hover,
+.fixed.inset-0.z-50 button[class*="bg-blue-600"]:hover {
+  box-shadow:
+    0 0 15px rgba(99, 102, 241, 0.45),
+    0 8px 24px rgba(79, 70, 229, 0.30) !important;
+}
+
+/* Remove Logo and Logout buttons */
+.fixed.inset-0.z-50 button[class*="text-red"],
+.fixed.inset-0.z-50 button[class*="border-red"] {
+  background: linear-gradient(135deg, #fff1f2, #ffe4e6) !important;
+  color: #e11d48 !important;
+  border: 1px solid #fecdd3 !important;
+  border-radius: 12px !important;
+}
+
+/* Logout hover */
+.fixed.inset-0.z-50 button[class*="text-red"]:hover {
+  box-shadow: 0 0 16px rgba(244, 63, 94, 0.20) !important;
+}
+
+/* File upload */
+.fixed.inset-0.z-50 input[type="file"] {
+  background: #ffffff !important;
+  border: 1px solid #c7d2fe !important;
+  border-radius: 12px !important;
+  color: #475569 !important;
+  padding: 8px !important;
+}
+
+/* Close button */
+.fixed.inset-0.z-50 button:has(svg) {
+  transition: all 0.25s ease !important;
+}
+
+
+/* =================================
+   SITEVAULT - COMPACT EMAIL MODAL
+================================= */
+
+.fixed.inset-0.z-\[200\] {
+  padding: 12px !important;
+  overflow-y: auto !important;
+}
+
+.fixed.inset-0.z-\[200\] > div {
+  width: 100% !important;
+  max-width: 440px !important;
+  max-height: 88vh !important;
+  overflow-y: auto !important;
+  padding: 20px !important;
+  border-radius: 20px !important;
+  margin: auto !important;
+  box-sizing: border-box !important;
+}
+
+/* Header */
+.fixed.inset-0.z-\[200\] h2 {
+  font-size: 19px !important;
+}
+
+/* Form spacing */
+.fixed.inset-0.z-\[200\] form {
+  gap: 12px !important;
+}
+
+/* Labels */
+.fixed.inset-0.z-\[200\] form label {
+  margin-bottom: 5px !important;
+  font-size: 13px !important;
+}
+
+/* Input fields */
+.fixed.inset-0.z-\[200\] input:not([type="checkbox"]) {
+  min-height: 42px !important;
+  padding: 9px 12px !important;
+  border-radius: 11px !important;
+  font-size: 14px !important;
+}
+
+/* Message box */
+.fixed.inset-0.z-\[200\] textarea {
+  min-height: 76px !important;
+  padding: 10px 12px !important;
+  border-radius: 11px !important;
+  font-size: 14px !important;
+}
+
+/* Photo selection buttons */
+.fixed.inset-0.z-\[200\] form button {
+  padding: 10px !important;
+  font-size: 13px !important;
+}
+
+/* Photo list */
+.fixed.inset-0.z-\[200\] form .max-h-64 {
+  max-height: 145px !important;
+}
+
+/* Photo thumbnails */
+.fixed.inset-0.z-\[200\] form img {
+  width: 38px !important;
+  height: 38px !important;
+}
+
+/* Footer buttons */
+.fixed.inset-0.z-\[200\] form button[type="submit"],
+.fixed.inset-0.z-\[200\] form button[type="button"] {
+  padding: 10px 12px !important;
+  border-radius: 10px !important;
+}
+
+
+/* =================================
+   SITEVAULT - MOBILE DASHBOARD
+================================= */
+
+@media (max-width: 767px) {
+
+  main {
+    margin-left: 0 !important;
+    padding: 16px !important;
+    padding-bottom: 90px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  main header {
+    gap: 12px !important;
+    margin-bottom: 22px !important;
+    padding-bottom: 16px !important;
+  }
+
+  main header h2 {
+    font-size: 27px !important;
+    line-height: 1.2 !important;
+  }
+
+  main header > div:last-child {
+    margin-left: auto !important;
+    align-self: flex-start !important;
+  }
+
+  main > div.mb-10.grid {
+    grid-template-columns: 1fr !important;
+    gap: 14px !important;
+  }
+
+  main > div.mb-8.flex.max-w-xl {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  main .rounded-2xl,
+  main .rounded-xl {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  main img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .mobile-bottom-nav {
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+}
+
+
+/* Fix mobile photo gallery bottom overlap */
+
+@media (max-width: 767px) {
+  .fixed.inset-y-0.left-0.right-0.z-40 {
+    bottom: 76px !important;
+    overflow-y: auto !important;
+    padding-bottom: 24px !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}
